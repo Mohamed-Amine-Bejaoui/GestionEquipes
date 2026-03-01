@@ -1,0 +1,6 @@
+{
+    "mongo_uRI": "mongodb://localhost:27017/miniprojet",
+    "jwtSecret":"jwtSecret",
+    "tokenExpire":"2455555"
+}
+    
